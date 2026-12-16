@@ -1,8 +1,9 @@
-# Snap Shack Photo Booth (PWA)
+# Snap Shack Photo Booth
 
 A fun, modern browser-based photo booth with filters, effects, and instant captures.
 
-**Now a Progressive Web App.**
+**Now a Progressive Web App + Downloadable application.**
+**PHOTOBOOTH VIBE AT <1mb !!**
 
 ## Quick Start (iOS)
 

@@ -9,6 +9,7 @@ A fun, modern browser-based photo booth with filters, effects, and instant captu
 
 1. Simply click on the link below
 2. enjoy our own photobooth!!
+3. Link for the photobooth:- https://notspydrr.github.io/snap-shack-photo-booth/?v=20261024-unmirror-2
 
 ## Quick Start (Android)
 1. Go to Latest Releases
@@ -17,11 +18,10 @@ A fun, modern browser-based photo booth with filters, effects, and instant captu
 4. ENJOY THE PHOTOBOOTH!!
 The app will open in standalone mode (no browser bar).
 
-Link for the photobooth:- https://notspydrr.github.io/snap-shack-photo-booth/?v=20261024-unmirror-2
 
 ## Android app
-
 Download the latest Snap-Shack photobooth from the latest releases!!
+##
 
-## This photobooth works both on android as an application and for ios, use the website link!!
-## The image will be saved on your phone gallery
+**This photobooth works both on android as an application and for ios, use the website link!!**
+**The image will be saved on your phone gallery**

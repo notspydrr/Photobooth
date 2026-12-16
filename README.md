@@ -8,9 +8,7 @@ A fun, modern browser-based photo booth with filters, effects, and instant captu
 
 1. Simply click on the link below
 2. enjoy our own photobooth!!
-
-              **OR**
-   
+            **OR**  
 1. Go to Latest Releases
 2. Download the "snap-shack-photo-booth-debug.1.apk"
 3. install the application

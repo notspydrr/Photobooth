@@ -23,5 +23,5 @@ Link for the photobooth:- https://notspydrr.github.io/snap-shack-photo-booth/?v=
 
 Download the latest Snap-Shack photobooth from the latest releases!!
 
-# This photobooth works both on android as an application and for ios, use the website link!!
-# The image will be saved on your phone gallery
+## This photobooth works both on android as an application and for ios, use the website link!!
+## The image will be saved on your phone gallery

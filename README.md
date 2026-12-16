@@ -17,11 +17,8 @@ A fun, modern browser-based photo booth with filters, effects, and instant captu
 3. install the application
 4. ENJOY THE PHOTOBOOTH!!
 The app will open in standalone mode (no browser bar).
-
-
-## Android app
-Download the latest Snap-Shack photobooth from the latest releases!!
 ##
+
 
 **This photobooth works both on android as an application and for ios, use the website link!!**
 **The image will be saved on your phone gallery**

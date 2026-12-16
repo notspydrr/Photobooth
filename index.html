@@ -796,6 +796,10 @@
       function closeModal() { ui.modal.classList.remove('is-visible'); }
       function downloadData(data, filename) {
         if (!data) return;
+        if (window.AndroidBridge?.saveImage) {
+          showToast(window.AndroidBridge.saveImage(data, filename) ? 'Photo saved to Pictures/Snap Shack.' : 'Could not save the photo.');
+          return;
+        }
         const a = document.createElement('a'); a.href = data; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
       }
       function showToast(message) {
@@ -834,12 +838,20 @@
         }
         await refreshFlipAvailability();
       });
-      ui.downloadSingle.addEventListener('click', () => showToast('Snapshot downloaded.'));
+      ui.downloadSingle.addEventListener('click', (event) => {
+        if (window.AndroidBridge?.saveImage) {
+          event.preventDefault();
+          downloadData(ui.downloadSingle.href, ui.downloadSingle.download);
+          return;
+        }
+        showToast('Snapshot downloaded.');
+      });
       $('#shareBooth').addEventListener('click', async () => {
         if (location.protocol !== 'https:') { showToast('Publish this page on HTTPS before sharing the booth link.'); return; }
+        const shareUrl = window.AndroidBridge ? 'https://notspydrr.github.io/snap-shack-photo-booth/?v=20261024-unmirror-2' : location.href;
         try {
-          if (navigator.share) await navigator.share({ title: document.title, text: 'Make a little magic with Flash Friend.', url: location.href });
-          else { await navigator.clipboard.writeText(location.href); showToast('Booth link copied. Send it to a friend!'); }
+          if (navigator.share) await navigator.share({ title: document.title, text: 'Make a little magic with Flash Friend.', url: shareUrl });
+          else { await navigator.clipboard.writeText(shareUrl); showToast('Booth link copied. Send it to a friend!'); }
         } catch (error) {
           if (error?.name !== 'AbortError') showToast('Copy the HTTPS address from your browser to share this booth.');
         }

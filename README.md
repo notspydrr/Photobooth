@@ -8,6 +8,11 @@ A fun, modern browser-based photo booth with filters, effects, and instant captu
 
 1. Simply click on the link below
 2. enjoy our own photobooth!!
+              **OR**
+1. Go to Latest Releases
+2. Download the "snap-shack-photo-booth-debug.1.apk"
+3. install the application
+4. ENJOY THE PHOTOBOOTH!!
 
 The app will open in standalone mode (no browser bar).
 
@@ -15,8 +20,7 @@ Link for the photobooth:- https://notspydrr.github.io/snap-shack-photo-booth/?v=
 
 ## Android app
 
-The `android/` folder contains an Android WebView wrapper that packages the photo booth for offline use. It asks Android for camera permission and saves photos to the device.
+Download the latest Snap-Shack photobooth from the latest releases!!
 
-Open `android/` in Android Studio and build the debug APK, or run `android/gradlew.bat assembleDebug` after installing Android SDK platform 35 and build tools 36.0.0. The APK is created at `android/app/build/outputs/apk/debug/app-debug.apk`.
-
-This local checkout also includes `snap-shack-photo-booth-debug.apk`, a debug-signed APK for direct testing.
+# This photobooth works both on android as an application and for ios, use the website link!!
+# The image will be saved on your phone gallery

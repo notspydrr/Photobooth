@@ -1,4 +1,4 @@
-# FlashFriend Photo Booth
+# Snap Shack Photo Booth
 
 A fun, modern browser-based photo booth with filters, effects, and instant captures.
 
